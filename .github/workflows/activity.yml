@@ -1,0 +1,36 @@
+name: Refresh profile activity
+
+on:
+  schedule:
+    - cron: '27 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: profile-activity
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main' && github.repository == 'narimanisakhanov-creator/narimanisakhanov-creator'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
+        with:
+          ref: refs/heads/main
+      - name: Read public project data
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .github/activity.py
+      - name: Publish changed activity blocks
+        shell: bash
+        run: |
+          git add -- README.md README.en.md
+          if git diff --cached --quiet --exit-code; then
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Refresh profile activity' -- README.md README.en.md
+          git push origin HEAD:refs/heads/main
