@@ -3,6 +3,7 @@
 import json
 import os
 import re
+from datetime import datetime, timezone
 from heapq import nlargest
 from itertools import chain
 from pathlib import Path
@@ -89,11 +90,14 @@ def main():
         documents.append((path, text, header, caption))
 
     rows, previous = snapshot()
+    captured = datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
     for path, text, header, caption in documents:
         prefix, _, rest = text.partition(START)
         old, _, suffix = rest.partition(END)
         newline = '\r\n' if old.startswith('\r\n') or '\r\n' in prefix else '\n'
-        lines = ['', '', f'| {header} |', '| --- | --- | ---: | --- | --- |', *rows]
+        label = 'Данные на' if path.name == 'README.md' else 'Snapshot as of'
+        lines = ['', '', f'_{label} {captured}_', '', f'| {header} |',
+                 '| --- | --- | ---: | --- | --- |', *rows]
         if previous:
             lines.extend(['', f'**{caption}:** ' + ' · '.join(previous)])
         block = newline.join([*lines, '', ''])
