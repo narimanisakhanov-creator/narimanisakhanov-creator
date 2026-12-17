@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title" aria-describedby="desc">
+  <title id="title">Jimmy Neutron — инструменты разработчика для Oh My Pi и Orca</title>
+  <desc id="desc">Слева на тёмной панели надписи «Jimmy Neutron» и «Developer tools for Oh My Pi &amp; Orca». Справа — мятная клавиша со знаком терминала &gt;_ на янтарном механическом переключателе, окружённая дорожками печатной платы.</desc>
+  <defs>
+    <rect id="panel" width="1200" height="320" rx="28"/>
+    <clipPath id="frame"><use href="#panel"/></clipPath>
+    <radialGradient id="ground" gradientUnits="userSpaceOnUse" cx="951" cy="131" r="440">
+      <stop stop-color="#17494a"/>
+      <stop offset=".52" stop-color="#0c2931"/>
+      <stop offset="1" stop-color="#0b1722"/>
+    </radialGradient>
+    <pattern id="pins" width="48" height="27" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="6.75" r="1.15" fill="#9dead4"/>
+      <circle cx="36" cy="20.25" r="1.15" fill="#9dead4"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop offset=".52" stop-color="#0b1722"/>
+      <stop offset=".7" stop-color="#0b1722" stop-opacity="0"/>
+    </linearGradient>
+    <g id="via">
+      <ellipse rx="6.5" ry="4" stroke-width="2.2" fill="#092127"/>
+      <ellipse rx="2.3" ry="1.4" stroke="none"/>
+    </g>
+    <g id="bridge">
+      <rect x="-10" y="-5.5" width="20" height="11" rx="2" fill="#06171e"/>
+      <rect x="-9" y="-5" width="18" height="8" rx="1.4" fill="#76b8ab"/>
+      <rect x="-5" y="-5" width="10" height="9" fill="#203c42"/>
+    </g>
+    <radialGradient id="shadow">
+      <stop stop-color="#020811"/>
+      <stop offset=".67" stop-color="#020811" stop-opacity=".87"/>
+      <stop offset="1" stop-color="#020811" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="board" x2="1" y2=".5">
+      <stop stop-color="#35756d"/>
+      <stop offset=".5" stop-color="#184044"/>
+      <stop offset="1" stop-color="#102c35"/>
+    </linearGradient>
+    <path id="plate" d="M-135-10-15-78Q0-86 15-78L135-10Q152 0 135 10L15 78Q0 86-15 78L-135 10Q-152 0-135-10Z"/>
+    <g id="screw">
+      <ellipse rx="9" ry="5.5" fill="#081c24" stroke="#5d9c8b" stroke-width="1.5"/>
+      <ellipse rx="6.3" ry="3.8" fill="#7fb8a4"/>
+      <path d="M-4 2.3 4-2.3" stroke="#153a3c" stroke-width="2.4"/>
+    </g>
+    <g id="contact">
+      <rect width="8" height="10" rx="1.6" fill="#0a2127" stroke="#061a21" stroke-width="3"/>
+      <rect width="8" height="8" rx="1.5" fill="#d68b3d"/>
+      <path d="M1 6H7" stroke="#ffdf92" stroke-width="2.4"/>
+    </g>
+    <g id="bank" transform="matrix(1 -.565 1 .565 42 244)">
+      <use href="#contact"/>
+      <use href="#contact" x="13"/>
+      <use href="#contact" x="26"/>
+      <use href="#contact" x="39"/>
+    </g>
+    <linearGradient id="switch">
+      <stop stop-color="#ae4c20"/>
+      <stop offset=".07" stop-color="#ff9734"/>
+      <stop offset=".31" stop-color="#ffce64"/>
+      <stop offset=".44" stop-color="#ff9e2e"/>
+      <stop offset=".5" stop-color="#ffdb7b"/>
+      <stop offset=".56" stop-color="#ef791a"/>
+      <stop offset=".84" stop-color="#eb7f1e"/>
+      <stop offset=".95" stop-color="#ffb43c"/>
+      <stop offset="1" stop-color="#b14912"/>
+    </linearGradient>
+    <g id="latch">
+      <path d="M19 210V237L31 230V203M59 188V214L71 207V181" fill="#872c12" opacity=".77"/>
+      <path d="M21 211V235L27 231.5V208M61 189V212L67 208.5V186" fill="#ffa42d"/>
+      <path d="M21 215V235L27 231.5M61 192V212L67 208.5" fill="none" stroke="#ffe49a" stroke-width="2"/>
+      <path d="M38 214 53 205.5V213L38 221.5Z" fill="#742919"/>
+      <path d="M39 219.5 52 212" stroke="#ffd263" stroke-width="2"/>
+    </g>
+    <linearGradient id="skirt">
+      <stop stop-color="#237e73"/>
+      <stop offset=".06" stop-color="#56c8a9"/>
+      <stop offset=".17" stop-color="#3cb799"/>
+      <stop offset=".43" stop-color="#299b87"/>
+      <stop offset=".47" stop-color="#38b298"/>
+      <stop offset=".53" stop-color="#146d65"/>
+      <stop offset=".83" stop-color="#0c5154"/>
+      <stop offset=".95" stop-color="#09505a"/>
+      <stop offset="1" stop-color="#227472"/>
+    </linearGradient>
+    <linearGradient id="sheen" x2="0" y2="1">
+      <stop stop-color="#abffdc" stop-opacity=".8"/>
+      <stop offset=".5" stop-color="#b0ffdb" stop-opacity="0"/>
+      <stop offset="1" stop-color="#031e29" stop-opacity=".27"/>
+    </linearGradient>
+    <path id="shell" d="M-111 91C-113 110-132 130-132 143V147Q-132 154-121 160L-16 219Q0 228 16 219L121 160Q132 154 132 147V143C132 130 113 110 111 91Z"/>
+    <path id="crown" d="M-16-59Q0-68 16-59L103-10Q120 0 103 10L16 59Q0 68-16 59L-103 10Q-120 0-103-10Z"/>
+    <linearGradient id="edge" x1=".15" y1=".85" x2=".85" y2=".15">
+      <stop stop-color="#cbffe7"/>
+      <stop offset=".45" stop-color="#8cf3c9"/>
+      <stop offset="1" stop-color="#4dd6b3"/>
+    </linearGradient>
+    <linearGradient id="dish" x1=".35" y1="0" x2=".65" y2="1">
+      <stop stop-color="#4bcba9"/>
+      <stop offset=".16" stop-color="#6fe4ba"/>
+      <stop offset=".76" stop-color="#9df8d3"/>
+      <stop offset="1" stop-color="#baffdf"/>
+    </linearGradient>
+    <path id="prompt" d="M-38-25Q-36-27-33-25L-5-5Q-1-2-1 0Q-1 3-5 5L-33 25Q-36 27-38 25L-44 19Q-46 17-43 15L-21 0-43-15Q-46-17-44-19ZM6 13H40Q43 13 43 16V23Q43 26 40 26H6Q3 26 3 23V16Q3 13 6 13Z"/>
+
+    <!-- Letter outlines keep the two lines independent of the viewer's fonts. -->
+    <path id="double-arch" d="M0 80V20H17V28Q23 18.5 34 18.5Q46 18.5 51 29Q58 18.5 70 18.5Q90 18.5 90 41V80H72V44Q72 34 63.5 34Q54 34 54 46V80H36V44Q36 34 27.5 34Q18 34 18 46V80Z"/>
+    <path id="lower-e" d="M1.5 14H14.6C14.6 8.9 12.3 6 8.2 6C4.1 6 1.5 9.1 1.5 14.1S4.1 22.3 8.5 22.3Q12.8 22.3 14.4 18.8"/>
+    <path id="lower-l" d="M1.5-1V22"/>
+    <ellipse id="lower-o" cx="8.1" cy="14.15" rx="6.6" ry="8.15"/>
+    <path id="lower-r" d="M1.5 6.3V22M1.5 13.7Q1.5 5.9 10 6.1"/>
+    <path id="upper-o" d="M18.5 11C18.5 18.2 15.1 22.3 10 22.3S1.5 18.2 1.5 11 4.9-.3 10-.3 18.5 3.8 18.5 11Z"/>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <use href="#panel" fill="url(#ground)"/>
+    <use href="#panel" fill="url(#pins)" opacity=".2"/>
+    <use href="#panel" fill="url(#fade)"/>
+    <g transform="translate(950 0)">
+      <!-- Copper routes and plated through-holes. -->
+      <g fill="none" stroke-linejoin="round" stroke-width="2.2">
+        <path stroke="#245052" d="M-95 129-154 96V64L-232 20H-282L-322-3M-111 137-166 106V73L-188 61M-81 120-127 94V35L-195-3M-164 180-235 220H-256M-141 231-200 264H-254L-357 322M-68 265-131 301V325M79 85 146 47V23L192-3M104 108 174 68H206L254 41M126 152 225 96V79L260 59M138 165 205 127H234L258 113M120 210 200 165H219L255 145M87 244 144 276H185L266 322M50 250 121 290H156L215 323"/>
+        <path stroke="#37766e" d="M-98 157-181 110M-131 190-181 162M-115 208-188 249H-212L-293 295M-104 230-161 262V281L-239 325M-26 265-106 310V325M72 103 155 56H186L217 38M108 144 166 111H184L255 71M105 208 203 153M127 219 184 187H202L258 219M118 231 175 263H206L259 293M24 276 109 324"/>
+        <path stroke="#5eb99b" d="M-162 124-181 113V110M-168 238-188 249H-212L-226 257M-161 268V281L-195 300M155 56H186L217 38M184 111 207 98M187 162 203 153M175 263H206L228 275"/>
+        <path stroke="#b58246" d="M-111 108-139 92V64L-201 29M-124 206-185 240H-209L-238 256M117 153 153 133H175L197 121M103 232 171 270V295L221 323"/>
+      </g>
+      <g stroke="#70c7aa" fill="#70c7aa">
+        <use href="#via" x="-181" y="110"/>
+        <use href="#via" x="-181" y="162"/>
+        <use href="#via" x="-164" y="180"/>
+        <use href="#via" x="-256" y="220"/>
+        <use href="#via" x="-293" y="295"/>
+        <use href="#via" x="-161" y="281"/>
+        <use href="#via" x="217" y="38"/>
+        <use href="#via" x="203" y="153"/>
+        <use href="#via" x="206" y="263"/>
+      </g>
+      <g stroke="#e9a953" fill="#ffca74">
+        <use href="#via" x="-201" y="29"/>
+        <use href="#via" x="-238" y="256"/>
+        <use href="#via" x="197" y="121"/>
+        <use href="#via" x="171" y="295"/>
+      </g>
+      <g opacity=".83">
+        <use href="#bridge" transform="matrix(1 .5625 -1 .5625 -173 45)"/>
+        <use href="#bridge" transform="matrix(1 -.5625 1 .5625 -182 293)"/>
+        <use href="#bridge" transform="matrix(1 -.5625 1 .5625 195 74)"/>
+        <use href="#bridge" transform="matrix(1 -.5625 1 .5625 217 61.6)"/>
+        <use href="#bridge" transform="matrix(1 .5625 -1 .5625 212 192.6)"/>
+      </g>
+
+      <!-- Socket, exposed contact banks and amber switch housing. -->
+      <ellipse cy="220" rx="185" ry="104" fill="url(#shadow)"/>
+      <g transform="translate(0 205)">
+        <use href="#plate" y="10" fill="#06161f" stroke="#06121b" stroke-width="4"/>
+        <use href="#plate" y="6" fill="#0d3338" stroke="#33766b" stroke-width="2"/>
+        <use href="#plate" fill="url(#board)" stroke="#68b49f" stroke-width="2.5"/>
+        <use href="#plate" transform="scale(.953)" fill="none" stroke="#071e27" stroke-width="2"/>
+        <use href="#screw" x="-121"/>
+        <use href="#screw" x="121"/>
+        <use href="#screw" y="67"/>
+      </g>
+      <use href="#bank"/>
+      <use href="#bank" transform="scale(-1 1)"/>
+      <path d="M-102 146V199Q-102 205-93 210L-13 255Q0 262 13 255L93 210Q102 205 102 199V146Z" fill="#061922" stroke="#080f19" stroke-width="4"/>
+      <path d="M-101 195Q-101 200-92 205L-13 250Q0 257 13 250L92 205Q101 200 101 195" fill="none" stroke="#427478" stroke-width="3"/>
+      <path d="M-95 151V192Q-95 198-87 202L-11 245Q0 251 11 245L87 202Q95 198 95 192V151Z" fill="url(#switch)" stroke="#f9a53b" stroke-width="2"/>
+      <path d="M-94 190Q-94 195-86 199L-11 241Q0 247 11 241L86 199Q94 195 94 190" fill="none" stroke="#ffe7a2" stroke-width="3"/>
+      <use href="#latch"/>
+      <use href="#latch" transform="scale(-1 1)"/>
+      <path d="M-102 159V185L-13 235Q0 242 13 235L102 185V159Z" fill="#602511" opacity=".4"/>
+      <path d="M-120 142V166L-16 225Q0 234 16 225L120 166V142Z" fill="#071820"/>
+
+      <!-- Tapered key walls, lower moulding and recessed indicator. -->
+      <use href="#shell" fill="url(#skirt)" stroke="#061e27" stroke-width="3"/>
+      <use href="#shell" fill="url(#sheen)"/>
+      <path d="M-132 143Q-132 150-120 157L-16 215Q0 224 16 215L120 157Q132 150 132 143V147Q132 154 121 160L16 219Q0 228-16 219L-121 160Q-132 154-132 147Z" fill="#063741"/>
+      <path d="M-131 143Q-131 149-119 155.5L-16 213.5Q0 222.5 16 213.5L119 155.5Q131 149 131 143" fill="none" stroke="#72ebbf" stroke-opacity=".52" stroke-width="2"/>
+      <path d="M-108 104Q-113 124-126 140Q-126 145-119 148L-105 156Q-103 130-94 112Z" fill="#b3ffdb" opacity=".16"/>
+      <path d="M-8 157Q-9 179-10 210Q-4 214 2 214L2 158Z" fill="#b0ffdb" opacity=".09"/>
+      <g transform="matrix(1 -.563 0 1 43 166)">
+        <rect width="38" height="12" rx="5" fill="#062e38" stroke="#278879" stroke-width="2"/>
+        <rect x="4" y="3" width="30" height="6" rx="2.5" fill="#ffad36"/>
+        <path d="M7 5H31" stroke="#ffe3a2" stroke-width="2.6" stroke-linecap="round"/>
+      </g>
+
+      <!-- Scooped mint top with a debossed terminal mark. -->
+      <g transform="translate(0 95)">
+        <use href="#crown" y="5" fill="#3bb292"/>
+        <use href="#crown" y="2.5" fill="#72dfb7"/>
+        <use href="#crown" fill="url(#edge)" stroke="#ccffe8" stroke-width="2.5"/>
+        <g transform="scale(.871 .858)">
+          <use href="#crown" y="2" fill="#dcffeb"/>
+          <use href="#crown" y="-1.6" fill="#3bb699"/>
+          <use href="#crown" fill="url(#dish)"/>
+        </g>
+        <use href="#prompt" y="2.5" fill="#dbffec"/>
+        <use href="#prompt" fill="#092e35"/>
+        <use href="#prompt" y="-2.2" fill="#0b1924"/>
+      </g>
+    </g>
+
+    <g aria-label="Jimmy Neutron" transform="translate(66 90) scale(.84 .91)" fill="#f0faf6" fill-rule="evenodd">
+      <path d="M9 0H58V51Q58 81.5 28 81.5Q0 81.5 0 53V49H18.5V53Q18.5 65 28.5 65Q39 65 39 52V16H9Z"/>
+      <path d="M68 20H86V80H68Z"/>
+      <rect x="67" y="-5" width="20" height="18" rx="5" fill="#ffb653"/>
+      <use href="#double-arch" x="96"/>
+      <use href="#double-arch" x="195"/>
+      <path d="M289 20H309L322.5 60.5 335 20H354L331 83Q325 101 307 101H296V86H304Q311 86 313.5 79Z"/>
+      <path d="M383 80V0H402L433 49V0H451V80H432L401 31V80Z"/>
+      <path d="M518 55H476Q477.5 68 490 68Q499 68 502 61H518Q514 81.5 489 81.5Q475 81.5 466.5 73T458 50Q458 36 466.5 27.25T489 18.5Q503 18.5 510.5 27T518 50ZM476 43H500.5Q499.5 32 488.5 32Q478.5 32 476 43Z"/>
+      <path d="M525 20H543V54Q543 66 552 66Q563 66 563 52V20H581V80H564V72Q558 81.5 546 81.5Q525 81.5 525 58Z"/>
+      <path d="M587 20H596V5H614V20H628V34H614V58Q614 65 621 65H629V80H617Q596 80 596 60V34H587Z"/>
+      <path d="M635 80V20H652V30Q657 18 672 19V37H667Q653 37 653 54V80Z"/>
+      <path d="M735 50Q735 64 726.5 72.75T704.5 81.5Q691 81.5 682.5 72.75T674 50Q674 36 682.5 27.25T704.5 18.5Q718 18.5 726.5 27.25T735 50ZM717 50Q717 33.5 704.5 33.5T692 50Q692 66.5 704.5 66.5T717 50Z"/>
+      <path d="M742 80V20H759V28Q765 18.5 777 18.5Q799 18.5 799 42V80H781V46Q781 34 771.5 34Q760 34 760 48V80Z"/>
+    </g>
+    <g aria-label="Developer tools for Oh My Pi &amp; Orca" transform="translate(69 205) scale(1.065)" fill="none" stroke="#bdd7d7" stroke-width="2.9" stroke-linejoin="round">
+      <path d="M1.5 0H8.3C14 0 17 4 17 11S14 22 8.3 22H1.5Z"/>
+      <use href="#lower-e" x="22"/>
+      <path d="M41.4 6.2 47.4 22H49.3L55.3 6.2"/>
+      <use href="#lower-e" x="58.6"/>
+      <use href="#lower-l" x="79.3"/>
+      <use href="#lower-o" x="86.2"/>
+      <path d="M108 6.3V29M108 14C108 9 110.6 6 114.5 6S121.1 9.1 121.1 14 118.4 22.3 114.5 22.3 108 19 108 14Z"/>
+      <use href="#lower-e" x="126.6"/>
+      <use href="#lower-r" x="147.3"/>
+      <path d="M172.8 1.8V17Q172.8 22 177.1 22H179.6M169 6.5H179.3"/>
+      <use href="#lower-o" x="182.3"/>
+      <use href="#lower-o" x="201.7"/>
+      <use href="#lower-l" x="222"/>
+      <path d="M242.1 10.6Q241.3 6 236.4 6C229.4 6 229.1 12.8 236.5 13.7S244.5 22.3 236.4 22.3Q231.6 22.3 230.5 17.9"/>
+      <path d="M259.7 22V4.7Q259.7-.7 265-.7H267M255.6 6.5H266.3"/>
+      <use href="#lower-o" x="268"/>
+      <use href="#lower-r" x="288"/>
+      <use href="#upper-o" x="310"/>
+      <path d="M335.5-1V22M335.5 13.1Q335.5 6 342.1 6Q347.6 6 347.6 12.1V22"/>
+      <path d="M364.5 22V0H366.5L374.5 17 382.5 0H384.5V22M390 6.2 396.5 22M403.7 6.2 396.3 23.6Q394.3 29 389.5 28.6"/>
+      <path d="M418.5 22V0H426.6Q432.8 0 432.8 6.6T426.6 13H418.5M440 6.3V22"/>
+      <circle cx="440" cy=".4" r="1.95" fill="#bdd7d7" stroke="none"/>
+      <path d="M473.4 22.6 459.2 7.9C455.9 4.4 457.9-.3 462.6-.3C467.9-.3 468.7 5.3 464.4 7.9L459.6 10.8C453.4 14.3 455 22.3 462.2 22.3C468.3 22.3 471.6 16.4 471.8 11.8"/>
+      <use href="#upper-o" x="486"/>
+      <use href="#lower-r" x="510"/>
+      <path d="M535.5 11.3Q534.4 6 529.4 6C525.3 6 522.5 9.2 522.5 14.1S525.3 22.3 529.4 22.3Q534.5 22.3 535.6 17M542.1 10.9Q542.6 6 548.1 6Q553.8 6 553.8 11.6V22M553.8 12.8C551.6 14.3 541.5 12.1 541.5 18Q541.5 22.3 546.8 22.3Q553.8 22.3 553.8 15.5"/>
+    </g>
+    <use href="#panel" fill="none" stroke="#71b8ab" stroke-width="2.5" stroke-opacity=".29"/>
+  </g>
+</svg>
