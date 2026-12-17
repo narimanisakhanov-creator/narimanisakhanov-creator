@@ -3,16 +3,48 @@
   <img src="./cover.gif" width="100%" alt="Jimmy Neutron — инструменты для Oh My Pi и Orca" />
 </picture></p>
 
-<p>Пишу расширения для Oh My Pi и Orca. Начинаю с мелочей, которые отвлекают каждый день: обрезанной строки состояния, непонятной настройки или одной правки в Excel, ради которой приходится переключаться между окнами.</p>
+**Русский** · [English](https://github.com/narimanisakhanov-creator/narimanisakhanov-creator/blob/main/README.en.md)　 [Все инструменты и установка](https://narimanisakhanov-creator.github.io/?lang=ru)
 
-<h3>Oh My Pi</h3>
+Пишу расширения для Oh My Pi и Orca. Здесь можно примерить строку состояния, найти настройку по-русски и посмотреть, как агент ищет код.
 
-<p><strong><a href="https://github.com/narimanisakhanov-creator/omp-statusline-studio">Statusline Studio</a></strong> — собери строку состояния и посмотри, как она выглядит в узком и широком терминале. Готовым пресетом можно поделиться.</p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/narimanisakhanov-creator/omp-settings-ru"><img src="./assets/omp-settings-ru.svg" width="100%" alt="Settings RU" /></a>
+<p>Найди параметр в <code>/settings</code> и сравни перевод с оригиналом.</p>
+<a href="https://narimanisakhanov-creator.github.io/omp-settings-ru/#demo">Попробовать поиск</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/narimanisakhanov-creator/omp-statusline-studio"><img src="./assets/omp-statusline-studio.svg" width="100%" alt="Statusline Studio" /></a>
+<p>Собери строку состояния в браузере и перенеси её в терминал.</p>
+<a href="https://narimanisakhanov-creator.github.io/omp-statusline-studio/ru.html#builder">Собрать пресет</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/narimanisakhanov-creator/orca-xlsx-editor"><img src="./assets/orca-xlsx-editor.svg" width="100%" alt="XLSX Editor" /></a>
+<p>Правь таблицы Excel и копируй ячейки с форматированием прямо в Orca.</p>
+<a href="https://www.onorca.dev/plugins/narimanisakhanov-creator/orca-xlsx-editor">Открыть в каталоге Orca</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/narimanisakhanov-creator/omp-nav-lens"><img src="./assets/omp-nav-lens.svg" width="100%" alt="Nav Lens" /></a>
+<p>Узнай, какие запросы агент повторяет при поиске по коду.</p>
+<a href="https://github.com/narimanisakhanov-creator/omp-nav-lens/blob/main/README.ru.md#demo">Посмотреть отчёт</a>
+</td>
+</tr>
+</table>
 
-<p><strong><a href="https://github.com/narimanisakhanov-creator/omp-settings-ru">Settings RU</a></strong> — ищи параметры по-русски и читай описания прямо в <code>/settings</code>.</p>
+### Обновления
 
-<p><strong><a href="https://github.com/narimanisakhanov-creator/omp-nav-lens">Nav Lens</a></strong> — узнай, какие поисковые запросы агент повторяет при работе с кодом. Отчёт собирается локально, без дополнительных вызовов модели.</p>
+<!-- activity:start -->
 
-<h3>Orca</h3>
+| Проект | Версия | Звёзды | Дата релиза | Последний пуш |
+| --- | --- | ---: | --- | --- |
+| [Statusline Studio](https://github.com/narimanisakhanov-creator/omp-statusline-studio) | [v2.2.27](https://github.com/narimanisakhanov-creator/omp-statusline-studio/releases/tag/v2.2.27) | 6 | 2026-12-16 | 2026-12-16 |
+| [Settings RU](https://github.com/narimanisakhanov-creator/omp-settings-ru) | [v0.59.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.59.0) | 10 | 2026-12-15 | 2026-12-15 |
+| [Nav Lens](https://github.com/narimanisakhanov-creator/omp-nav-lens) | [v0.2.1](https://github.com/narimanisakhanov-creator/omp-nav-lens/releases/tag/v0.2.1) | 0 | 2026-12-14 | 2026-12-14 |
+| [XLSX Editor](https://github.com/narimanisakhanov-creator/orca-xlsx-editor) | [v1.1.5](https://github.com/narimanisakhanov-creator/orca-xlsx-editor/releases/tag/v1.1.5) | 3 | 2026-11-07 | 2026-11-07 |
 
-<p><strong><a href="https://github.com/narimanisakhanov-creator/orca-xlsx-editor">XLSX Editor</a></strong> — ищи по всей книге Excel, меняй строки и столбцы, копируй ячейки с форматированием прямо в Orca.</p>
+**Предыдущие релизы:** Statusline Studio [v2.2.26](https://github.com/narimanisakhanov-creator/omp-statusline-studio/releases/tag/v2.2.26) (2026-12-16) · Statusline Studio [v2.2.25](https://github.com/narimanisakhanov-creator/omp-statusline-studio/releases/tag/v2.2.25) (2026-12-16)
+
+<!-- activity:end -->
