@@ -38,15 +38,15 @@
 
 <!-- activity:start -->
 
-_Данные на 2026-12-18 11:30 UTC_
+_Данные на 2026-12-19 10:55 UTC_
 
 | Проект | Версия | Звёзды | Дата релиза | Последний пуш |
 | --- | --- | ---: | --- | --- |
 | [Statusline Studio](https://github.com/narimanisakhanov-creator/omp-statusline-studio) | [v2.2.29](https://github.com/narimanisakhanov-creator/omp-statusline-studio/releases/tag/v2.2.29) | 7 | 2026-12-17 | 2026-12-17 |
-| [Settings RU](https://github.com/narimanisakhanov-creator/omp-settings-ru) | [v0.63.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.63.0) | 11 | 2026-12-18 | 2026-12-18 |
+| [Settings RU](https://github.com/narimanisakhanov-creator/omp-settings-ru) | [v0.65.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.65.0) | 11 | 2026-12-19 | 2026-12-19 |
 | [Nav Lens](https://github.com/narimanisakhanov-creator/omp-nav-lens) | [v0.3.0](https://github.com/narimanisakhanov-creator/omp-nav-lens/releases/tag/v0.3.0) | 0 | 2026-12-17 | 2026-12-17 |
 | [XLSX Editor](https://github.com/narimanisakhanov-creator/orca-xlsx-editor) | [v1.1.6](https://github.com/narimanisakhanov-creator/orca-xlsx-editor/releases/tag/v1.1.6) | 3 | 2026-12-17 | 2026-12-17 |
 
-**Предыдущие релизы:** Settings RU [v0.62.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.62.0) (2026-12-18) · Settings RU [v0.61.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.61.0) (2026-12-18)
+**Предыдущие релизы:** Settings RU [v0.64.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.64.0) (2026-12-19) · Settings RU [v0.63.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.63.0) (2026-12-18)
 
 <!-- activity:end -->
