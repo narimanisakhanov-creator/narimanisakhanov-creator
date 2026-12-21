@@ -4,7 +4,6 @@ import json
 import os
 import re
 from datetime import datetime, timezone
-from heapq import nlargest
 from itertools import chain
 from pathlib import Path
 from urllib.parse import quote
@@ -13,10 +12,10 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parents[1]
 OWNER = 'narimanisakhanov-creator'
 PROJECTS = {
-    'omp-statusline-studio': 'Statusline Studio',
     'omp-settings-ru': 'Settings RU',
-    'omp-nav-lens': 'Nav Lens',
+    'omp-statusline-studio': 'Statusline Studio',
     'orca-xlsx-editor': 'XLSX Editor',
+    'omp-nav-lens': 'Nav Lens',
 }
 START = '<!-- activity:start -->'
 END = '<!-- activity:end -->'
@@ -53,13 +52,14 @@ def version_link(url, release):
 
 def snapshot():
     rows, history = [], []
+    total_stars = total_releases = 0
     for slug, name in PROJECTS.items():
         url = f'https://github.com/{OWNER}/{slug}'
         repo = github(slug)
         if repo['visibility'] != 'public':
             raise ValueError(f'Cannot publish activity for non-public repository: {slug}')
         stars = repo['stargazers_count']
-        pushed = (repo['pushed_at'] or '—')[:10]
+        total_stars += stars
         releases = stable_releases(slug)
         first = next(releases, None)
         version = published = '—'
@@ -67,40 +67,54 @@ def snapshot():
             latest = github(f'{slug}/releases/latest')
             version = version_link(url, latest)
             published = latest['published_at'][:10]
-            older = (release for release in chain([first], releases)
-                     if release['tag_name'] != latest['tag_name']
-                     and release['published_at'] < latest['published_at'])
-            for release in nlargest(2, older, key=lambda item: item['published_at']):
-                history.append((release['published_at'], name, version_link(url, release)))
-        rows.append(f'| [{name}]({url}) | {version} | {stars} | {published} | {pushed} |')
-    previous = [f'{name} {link} ({date[:10]})' for date, name, link in sorted(history, reverse=True)[:2]]
-    return rows, previous
+            found_latest = False
+            for release in chain((first,), releases):
+                total_releases += 1
+                date = release['published_at']
+                if release['tag_name'] == latest['tag_name']:
+                    found_latest = True
+                    continue
+                if date >= latest['published_at']:
+                    continue
+                if len(history) == 2 and date < history[-1][0]:
+                    continue
+                history.append((date, name, version_link(url, release)))
+                history.sort(reverse=True)
+                del history[2:]
+            if not found_latest:
+                raise ValueError(f"Latest release {latest['tag_name']} missing from stable releases for {slug}")
+        rows.append(f'| [{name}]({url}) | {version} | {stars} | {published} |')
+    previous = [f'{name} {link} ({date[:10]})' for date, name, link in history]
+    return rows, previous, total_stars, total_releases
 
 
 def main():
+    rows, previous, stars, releases = snapshot()
+    captured = datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
     documents = []
-    for filename, header, caption in (
-        ('README.md', 'Проект | Версия | Звёзды | Дата релиза | Последний пуш', 'Предыдущие релизы'),
-        ('README.en.md', 'Project | Version | Stars | Released | Last push', 'Previous releases'),
+    for filename, summary, header, caption, label in (
+        ('README.md', 'Проектов: **{}** · Звёзд на GitHub: **{}** · Стабильных релизов: **{}**',
+         'Проект | Версия | Звёзды | Релиз', 'Предыдущие релизы и время обновления', 'Данные на'),
+        ('README.en.md', 'Projects: **{}** · GitHub stars: **{}** · Stable releases: **{}**',
+         'Project | Version | Stars | Released', 'Previous releases and snapshot time', 'Snapshot as of'),
     ):
         path = ROOT / filename
         text = path.read_bytes().decode('utf-8')
         if text.count(START) != 1 or text.count(END) != 1 or text.index(START) >= text.index(END):
             raise ValueError(f'Expected one ordered activity marker pair in {filename}')
-        documents.append((path, text, header, caption))
+        documents.append((path, text, summary, header, caption, label))
 
-    rows, previous = snapshot()
-    captured = datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
-    for path, text, header, caption in documents:
+    for path, text, summary, header, caption, label in documents:
         prefix, _, rest = text.partition(START)
         old, _, suffix = rest.partition(END)
         newline = '\r\n' if old.startswith('\r\n') or '\r\n' in prefix else '\n'
-        label = 'Данные на' if path.name == 'README.md' else 'Snapshot as of'
-        lines = ['', '', f'_{label} {captured}_', '', f'| {header} |',
-                 '| --- | --- | ---: | --- | --- |', *rows]
+        lines = ['', '', summary.format(len(rows), stars, releases), '', f'| {header} |',
+                 '| --- | --- | ---: | --- |', *rows, '',
+                 '<details>', f'<summary>{caption}</summary>', '']
         if previous:
-            lines.extend(['', f'**{caption}:** ' + ' · '.join(previous)])
-        block = newline.join([*lines, '', ''])
+            lines.extend([' · '.join(previous), ''])
+        lines.extend([f'_{label} {captured}_', '', '</details>', '', ''])
+        block = newline.join(lines)
         if block != old:
             path.write_bytes((prefix + START + block + END + suffix).encode('utf-8'))
 
