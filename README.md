@@ -69,7 +69,7 @@
 
 Settings RU [v0.65.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.65.0) (2026-12-19) · Settings RU [v0.64.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.64.0) (2026-12-19)
 
-_Данные на 2026-12-21 11:29 UTC_
+_Данные на 2026-12-21 13:23 UTC_
 
 </details>
 
