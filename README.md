@@ -55,11 +55,11 @@
 
 <!-- activity:start -->
 
-Проектов: **4** · Звёзд на GitHub: **24** · Стабильных релизов: **108**
+Проектов: **4** · Звёзд на GitHub: **24** · Стабильных релизов: **110**
 
 | Проект | Версия | Звёзды | Релиз |
 | --- | --- | ---: | --- |
-| [Settings RU](https://github.com/narimanisakhanov-creator/omp-settings-ru) | [v0.69.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.69.0) | 13 | 2026-12-22 |
+| [Settings RU](https://github.com/narimanisakhanov-creator/omp-settings-ru) | [v0.71.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.71.0) | 13 | 2026-12-23 |
 | [Statusline Studio](https://github.com/narimanisakhanov-creator/omp-statusline-studio) | [v2.2.29](https://github.com/narimanisakhanov-creator/omp-statusline-studio/releases/tag/v2.2.29) | 7 | 2026-12-17 |
 | [XLSX Editor](https://github.com/narimanisakhanov-creator/orca-xlsx-editor) | [v1.1.6](https://github.com/narimanisakhanov-creator/orca-xlsx-editor/releases/tag/v1.1.6) | 3 | 2026-12-17 |
 | [Nav Lens](https://github.com/narimanisakhanov-creator/omp-nav-lens) | [v0.5.1](https://github.com/narimanisakhanov-creator/omp-nav-lens/releases/tag/v0.5.1) | 1 | 2026-12-22 |
@@ -67,9 +67,9 @@
 <details>
 <summary>Предыдущие релизы и время обновления</summary>
 
-Nav Lens [v0.5.0](https://github.com/narimanisakhanov-creator/omp-nav-lens/releases/tag/v0.5.0) (2026-12-22) · Nav Lens [v0.4.0](https://github.com/narimanisakhanov-creator/omp-nav-lens/releases/tag/v0.4.0) (2026-12-22)
+Settings RU [v0.70.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.70.0) (2026-12-22) · Nav Lens [v0.5.0](https://github.com/narimanisakhanov-creator/omp-nav-lens/releases/tag/v0.5.0) (2026-12-22)
 
-_Данные на 2026-12-22 12:52 UTC_
+_Данные на 2026-12-23 12:33 UTC_
 
 </details>
 
