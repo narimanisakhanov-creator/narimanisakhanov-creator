@@ -69,7 +69,7 @@ Projects: **4** · GitHub stars: **25** · Stable releases: **113**
 
 Settings RU [v0.73.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.73.0) (2026-12-24) · Settings RU [v0.72.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.72.0) (2026-12-24)
 
-_Snapshot as of 2026-12-25 12:28 UTC_
+_Snapshot as of 2026-12-26 11:49 UTC_
 
 </details>
 
