@@ -1,6 +1,6 @@
 <p><a href="https://narimanisakhanov-creator.github.io/flight/"><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/flight.webp" />
-  <img src="./assets/flight-motion.webp" width="100%" alt="Jimmy Neutron. Открыть Flight и попробовать четыре расширения" />
+  <img src="./assets/flight-motion.webp" width="100%" alt="Jimmy Neutron. Открыть Flight и попробовать расширения" />
 </picture></a></p>
 
 **Русский** · [English](https://github.com/narimanisakhanov-creator/narimanisakhanov-creator/blob/main/README.en.md)　 [Демо](https://narimanisakhanov-creator.github.io/flight/#projects) · [Установка](https://narimanisakhanov-creator.github.io/flight/#install) · [Написать мне](https://github.com/narimanisakhanov-creator/narimanisakhanov-creator/issues/new)
@@ -9,7 +9,13 @@
 
 <a name="мои-инструменты"></a>
 
-## [Statusline Studio 3.0](https://github.com/narimanisakhanov-creator/omp-statusline-studio)
+<!-- studio:start -->
+
+## [Statusline Studio 3.0.0](https://github.com/narimanisakhanov-creator/omp-statusline-studio)
+
+[Строка подстраивается под ширину окна](https://github.com/narimanisakhanov-creator/omp-statusline-studio/releases/tag/v3.0.0)
+
+<!-- studio:end -->
 
 Делишь терминал пополам? Нажми <kbd>W</kbd> и выбери вторую строку состояния для узкого окна. При пороге в 90 колонок Studio покажет короткую строку на 89, а на 90 вернёт полную.
 
@@ -27,23 +33,27 @@
 - <kbd>J</kbd> откроет последние 10 успешно применённых раскладок. <kbd>K</kbd> добавит пресет в избранное.
 - <kbd>/</kbd> найдёт пресет, <kbd>A</kbd> сравнит его с черновиком.
 
-[Все изменения 3.0](https://github.com/narimanisakhanov-creator/omp-statusline-studio/releases/tag/v3.0.0)
-
 </details>
 
-## Ещё три расширения
+## Другие расширения
 
 <p><a href="https://narimanisakhanov-creator.github.io/omp-settings-ru/#demo"><img src="./assets/key-settings.png" width="104" align="left" alt="Попробовать поиск настроек" /></a><strong><a href="https://github.com/narimanisakhanov-creator/omp-settings-ru">Settings RU</a></strong><br />
-Ищи в <code>/settings</code> по-русски и сверяй перевод с оригиналом. В каталоге OMP 19.8.14 переведены все 548 записей. Вкладки и группы остались на английском.<br />
+Ищи в <code>/settings</code> по-русски и сверяй перевод с оригиналом. Названия вкладок и групп остаются на английском.<br />
+<!-- settings:start --><a href="https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.74.0">v0.74.0</a> · OMP 19.8.13 &#8594; 19.8.14. Новые переводы не потребовались&#58; каталог подходит к исходным текстам этой версии. Переведено 548 из 548 записей.<br /><!-- settings:end -->
 <a href="https://narimanisakhanov-creator.github.io/omp-settings-ru/#demo">Попробовать поиск</a><br clear="left" /></p>
 
 <p><a href="https://narimanisakhanov-creator.github.io/flight/#nav-lens"><img src="./assets/key-search.png" width="104" align="left" alt="Разобрать повторный поиск" /></a><strong><a href="https://github.com/narimanisakhanov-creator/omp-nav-lens">Nav Lens</a></strong><br />
-Посмотри, где агент дважды искал один и тот же код. По умолчанию Nav Lens только наблюдает. Если включить свёртку повторов, он сначала сверит строки <code>grep</code> с файлом.<br />
+Посмотри, где агент дважды искал один и тот же код. По умолчанию Nav Lens только наблюдает.<br />
+<!-- nav:start --><a href="https://github.com/narimanisakhanov-creator/omp-nav-lens/releases/tag/v0.5.1">v0.5.1</a> · Проверка grep перед свёрткой<br /><!-- nav:end -->
 <a href="https://narimanisakhanov-creator.github.io/flight/#nav-lens">Разобрать пример</a> · <a href="https://github.com/narimanisakhanov-creator/omp-nav-lens/blob/main/README.ru.md#demo">Посмотреть отчёт</a><br clear="left" /></p>
 
 <p><a href="https://narimanisakhanov-creator.github.io/flight/#workbook"><img src="./assets/key-sheet.png" width="104" align="left" alt="Открыть учебную таблицу" /></a><strong><a href="https://github.com/narimanisakhanov-creator/orca-xlsx-editor">XLSX Editor</a></strong><br />
 Найди ячейку на другом листе, поправь значение и скопируй выделение как таблицу Markdown. Всё внутри Orca, без запуска Excel.<br />
+<!-- xlsx:start --><a href="https://github.com/narimanisakhanov-creator/orca-xlsx-editor/releases/tag/v1.1.6">v1.1.6</a> · Если впервые открываешь книгу в Orca, теперь можно увидеть поиск и вставку строки до установки.<br /><!-- xlsx:end -->
 <a href="https://narimanisakhanov-creator.github.io/flight/#workbook">Попробовать на примере</a> · <a href="https://orca.dev/plugins/narimanisakhanov-creator/orca-xlsx-editor">Открыть в Orca Plugins</a><br clear="left" /></p>
+
+<!-- more:start -->
+<!-- more:end -->
 
 ## Вклад в Open Source
 
@@ -60,24 +70,28 @@
 
 </details>
 
-### Сейчас в работе
+### Мои отчёты и предложения
 
-Разработчик `context-mode` [подтвердил исправление в `main`](https://github.com/mksglu/context-mode/issues/1662#issuecomment-8112294069): при чтении `skill://` модель получает инструкцию целиком. Задача открыта до релиза.
+Разработчик `context-mode` [подтвердил исправление в `main`](https://github.com/mksglu/context-mode/issues/1662#issuecomment-8112294069): при чтении `skill://` модель получает инструкцию целиком. <!-- issue-1662:start -->Задача открыта<!-- issue-1662:end -->.
 
-Предложил показывать [статус команды при сокращении вывода](https://github.com/mksglu/context-mode/issues/1661) и [исход фоновых задач в архиве OMP](https://github.com/can1357/oh-my-pi/issues/24591). Успешный `wait` не означает, что задача выполнена.
+Предложил показывать [статус команды при сокращении вывода](https://github.com/mksglu/context-mode/issues/1661) (<!-- issue-1661:start -->открыто<!-- issue-1661:end -->) и [исход фоновых задач в архиве OMP](https://github.com/can1357/oh-my-pi/issues/24591) (<!-- issue-24591:start -->открыто<!-- issue-24591:end -->). Успешный `wait` не означает, что задача выполнена.
 
 <details>
 <summary>Другие предложения для OMP и context-mode</summary>
 
-- [Подсказывать, как вернуться к задаче после сжатия контекста](https://github.com/mksglu/context-mode/issues/1621).
-- [Различать пустую выдачу поиска и чтение по порядку](https://github.com/mksglu/context-mode/issues/1573).
-- [Подсказать агенту, что он повторяет одну и ту же ошибку в аргументах](https://github.com/can1357/oh-my-pi/issues/24592).
+- [Подсказывать, как вернуться к задаче после сжатия контекста](https://github.com/mksglu/context-mode/issues/1621) · <!-- issue-1621:start -->открыто<!-- issue-1621:end -->
+- [Различать пустую выдачу поиска и чтение по порядку](https://github.com/mksglu/context-mode/issues/1573) · <!-- issue-1573:start -->открыто<!-- issue-1573:end -->
+- [Подсказать агенту, что он повторяет одну и ту же ошибку в аргументах](https://github.com/can1357/oh-my-pi/issues/24592) · <!-- issue-24592:start -->открыто<!-- issue-24592:end -->
 
 </details>
 
 ## Проекты в цифрах
 
-[XLSX Editor: **126 установок**](https://orca.dev/plugins/narimanisakhanov-creator/orca-xlsx-editor) по данным каталога Orca на 27 декабря 2026 года.
+<!-- installs:start -->
+
+[XLSX Editor: **126 установок**](https://orca.dev/plugins/narimanisakhanov-creator/orca-xlsx-editor) по данным каталога Orca на 2026-12-27.
+
+<!-- installs:end -->
 
 <!-- activity:start -->
 
@@ -105,4 +119,4 @@ _Данные на 2026-12-27 11:56 UTC_
 
 [Что мешает тебе в OMP или Orca?](https://github.com/narimanisakhanov-creator/narimanisakhanov-creator/issues/new) Напиши по-русски или по-английски. Достаточно примера и ожидаемого результата. Обсуждение публичное: не прикладывай рабочие файлы и ключи доступа.
 
-<sub>Пишу на TypeScript, JavaScript и Python. Использую Bun. [Как обновляется статистика](https://github.com/narimanisakhanov-creator/narimanisakhanov-creator/blob/main/.github/activity.py)</sub>
+<sub>Пишу на TypeScript, JavaScript и Python. Использую Bun. [Как обновляется профиль](https://github.com/narimanisakhanov-creator/narimanisakhanov-creator/blob/main/.github/activity.py)</sub>

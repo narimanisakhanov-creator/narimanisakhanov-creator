@@ -2,7 +2,7 @@ name: Refresh profile activity
 
 on:
   schedule:
-    - cron: '27 5 * * *'
+    - cron: '17,47 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -19,6 +19,8 @@ jobs:
       - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
         with:
           ref: refs/heads/main
+      - name: Check profile generation
+        run: python3 -B -m unittest discover -s .github -p 'test_*.py'
       - name: Read public project data
         env:
           GITHUB_TOKEN: ${{ github.token }}
