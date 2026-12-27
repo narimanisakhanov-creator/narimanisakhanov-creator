@@ -1,57 +1,83 @@
-<p><picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./cover.svg" />
-  <img src="./cover.gif" width="100%" alt="Jimmy Neutron — инструменты для Oh My Pi и Orca" />
-</picture></p>
+<p><a href="https://narimanisakhanov-creator.github.io/flight/"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/flight.webp" />
+  <img src="./assets/flight-motion.webp" width="100%" alt="Jimmy Neutron. Открыть Flight и попробовать четыре расширения" />
+</picture></a></p>
 
-**Русский** · [English](https://github.com/narimanisakhanov-creator/narimanisakhanov-creator/blob/main/README.en.md)　 [Установка](https://narimanisakhanov-creator.github.io/?lang=ru) · [Написать мне](https://github.com/narimanisakhanov-creator/narimanisakhanov-creator/issues/new)
+**Русский** · [English](https://github.com/narimanisakhanov-creator/narimanisakhanov-creator/blob/main/README.en.md)　 [Демо](https://narimanisakhanov-creator.github.io/flight/#projects) · [Установка](https://narimanisakhanov-creator.github.io/flight/#install) · [Написать мне](https://github.com/narimanisakhanov-creator/narimanisakhanov-creator/issues/new)
 
-**Я Джимми.** Делаю расширения для **Oh My Pi** и **Orca**. Обычно начинаю с того, что мешает мне самому: настройку трудно найти, агент снова ищет тот же код, а ради одной ячейки приходится открывать Excel.
+**Я Джимми.** Пишу расширения для **Oh My Pi** и **Orca**. Обычно начинаю с того, что мешает мне самому. Например, зачем запускать Excel ради одной ячейки?
 
-## Мои инструменты
+<a name="мои-инструменты"></a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/narimanisakhanov-creator/omp-settings-ru"><img src="./assets/omp-settings-ru.svg" width="100%" alt="Settings RU" /></a>
-<p>Найди настройку OMP по-русски и сравни перевод с оригиналом.</p>
-<a href="https://narimanisakhanov-creator.github.io/omp-settings-ru/#demo">Попробовать поиск</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/narimanisakhanov-creator/omp-statusline-studio"><img src="./assets/omp-statusline-studio.svg" width="100%" alt="Statusline Studio" /></a>
-<p>Собери строку состояния в браузере и перенеси её в терминал.</p>
-<a href="https://narimanisakhanov-creator.github.io/omp-statusline-studio/ru.html#builder">Собрать пресет</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/narimanisakhanov-creator/orca-xlsx-editor"><img src="./assets/orca-xlsx-editor.svg" width="100%" alt="XLSX Editor" /></a>
-<p>Редактируй Excel в Orca и копируй ячейки с форматированием.</p>
-<a href="https://www.onorca.dev/plugins/narimanisakhanov-creator/orca-xlsx-editor">Открыть в каталоге Orca</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/narimanisakhanov-creator/omp-nav-lens"><img src="./assets/omp-nav-lens.svg" width="100%" alt="Nav Lens" /></a>
-<p>Узнай, какие запросы агент повторяет при поиске по коду.</p>
-<a href="https://github.com/narimanisakhanov-creator/omp-nav-lens/blob/main/README.ru.md#demo">Посмотреть отчёт</a>
-</td>
-</tr>
-</table>
+## [Statusline Studio 3.0](https://github.com/narimanisakhanov-creator/omp-statusline-studio)
+
+Делишь терминал пополам? Нажми <kbd>W</kbd> и выбери вторую строку состояния для узкого окна. При пороге в 90 колонок Studio покажет короткую строку на 89, а на 90 вернёт полную.
+
+<p><a href="https://narimanisakhanov-creator.github.io/omp-statusline-studio/ru.html#builder"><picture>
+  <source media="(max-width: 640px)" srcset="./assets/presets-mobile.png" />
+  <img src="./assets/presets.png" width="100%" alt="Сравнение трёх пресетов OMP: Orbit показывает модель, Forge выводит ветку Git, Flow показывает скорость. Открыть конструктор" />
+</picture></a></p>
+
+**[Собрать пресет в браузере](https://narimanisakhanov-creator.github.io/omp-statusline-studio/ru.html#builder)** · [Установить Studio](https://narimanisakhanov-creator.github.io/omp-statusline-studio/ru.html#install)
+
+<details>
+<summary>Горячие клавиши в <code>/statusline ru</code></summary>
+
+- <kbd>O</kbd> покажет, что не помещается и как будет выглядеть строка после оптимизации. Пробел переносит изменения в черновик, <kbd>Z</kbd> отменяет правку.
+- <kbd>J</kbd> откроет последние 10 успешно применённых раскладок. <kbd>K</kbd> добавит пресет в избранное.
+- <kbd>/</kbd> найдёт пресет, <kbd>A</kbd> сравнит его с черновиком.
+
+[Все изменения 3.0](https://github.com/narimanisakhanov-creator/omp-statusline-studio/releases/tag/v3.0.0)
+
+</details>
+
+## Ещё три расширения
+
+<p><a href="https://narimanisakhanov-creator.github.io/omp-settings-ru/#demo"><img src="./assets/key-settings.png" width="104" align="left" alt="Попробовать поиск настроек" /></a><strong><a href="https://github.com/narimanisakhanov-creator/omp-settings-ru">Settings RU</a></strong><br />
+Ищи в <code>/settings</code> по-русски и сверяй перевод с оригиналом. В каталоге OMP 19.8.14 переведены все 548 записей. Вкладки и группы остались на английском.<br />
+<a href="https://narimanisakhanov-creator.github.io/omp-settings-ru/#demo">Попробовать поиск</a><br clear="left" /></p>
+
+<p><a href="https://narimanisakhanov-creator.github.io/flight/#nav-lens"><img src="./assets/key-search.png" width="104" align="left" alt="Разобрать повторный поиск" /></a><strong><a href="https://github.com/narimanisakhanov-creator/omp-nav-lens">Nav Lens</a></strong><br />
+Посмотри, где агент дважды искал один и тот же код. По умолчанию Nav Lens только наблюдает. Если включить свёртку повторов, он сначала сверит строки <code>grep</code> с файлом.<br />
+<a href="https://narimanisakhanov-creator.github.io/flight/#nav-lens">Разобрать пример</a> · <a href="https://github.com/narimanisakhanov-creator/omp-nav-lens/blob/main/README.ru.md#demo">Посмотреть отчёт</a><br clear="left" /></p>
+
+<p><a href="https://narimanisakhanov-creator.github.io/flight/#workbook"><img src="./assets/key-sheet.png" width="104" align="left" alt="Открыть учебную таблицу" /></a><strong><a href="https://github.com/narimanisakhanov-creator/orca-xlsx-editor">XLSX Editor</a></strong><br />
+Найди ячейку на другом листе, поправь значение и скопируй выделение как таблицу Markdown. Всё внутри Orca, без запуска Excel.<br />
+<a href="https://narimanisakhanov-creator.github.io/flight/#workbook">Попробовать на примере</a> · <a href="https://orca.dev/plugins/narimanisakhanov-creator/orca-xlsx-editor">Открыть в Orca Plugins</a><br clear="left" /></p>
 
 ## Вклад в Open Source
 
-В **context-mode** я нашёл две проблемы, воспроизвёл их и передал разработчику результаты. Оба исправления вошли в [версию 2.2.23](https://github.com/mksglu/context-mode/releases/tag/v2.2.23).
+**Почему поиск 17 байт читал весь индекс?** Я [воспроизвёл проблему](https://github.com/mksglu/context-mode/issues/1572) в `context-mode`. После исправления точный поиск по одному источнику занял **1,83 мс вместо 69,07 мс**. Это [медиана семи замеров разработчика](https://github.com/mksglu/context-mode/issues/1572#issuecomment-7878768175) при 345 000 фрагментах в соседнем источнике.
 
-- **[Поиск по одному источнику](https://github.com/mksglu/context-mode/issues/1572).** Даже ради 17 байт `ctx_search` просматривал весь индекс. После исправления тот же поиск занял **1,83 мс вместо 69,07 мс** — [замеры разработчика](https://github.com/mksglu/context-mode/issues/1572#issuecomment-7878768175).
-- **[Установка через OMP Marketplace](https://github.com/mksglu/context-mode/issues/1574).** После обновления проверил установку в чистом профиле: все 9 инструментов доступны без дублей, диагностика проходит.
+**Куда пропали 190 токенов?** В [моём примере](https://github.com/can1357/oh-my-pi/issues/23934) `omp stats --summary` показывал 30 вместо 220. Разработчики Oh My Pi [добавили в итог чтение и запись кеша](https://github.com/can1357/oh-my-pi/pull/23938).
+
+<details>
+<summary>Другие исправления по моим отчётам</summary>
+
+- **Oh My Pi:** [пример с фильтрацией истории](https://github.com/can1357/oh-my-pi/issues/23936) помог найти случай, когда расширение не получало `onRewrite`. [Исправление принято](https://github.com/can1357/oh-my-pi/pull/23956).
+- **context-mode:** в [2.2.23](https://github.com/mksglu/context-mode/releases/tag/v2.2.23) вместе с поиском исправили [установку из OMP Marketplace](https://github.com/mksglu/context-mode/issues/1574). В чистом профиле я проверил все 9 инструментов: дублей нет.
+- **context-mode:** в [2.2.24](https://github.com/mksglu/context-mode/issues/1620#issuecomment-7960664688) подсказка для чтения большого файла в OMP указывает диапазон строк прямо в `path`.
+
+</details>
 
 ### Сейчас в работе
 
-Проверяю, как агент [возвращается к задаче после сжатия контекста](https://github.com/mksglu/context-mode/issues/1621) и [читает большие файлы по строкам](https://github.com/mksglu/context-mode/issues/1620). Для обоих сценариев опубликовал шаги проверки.
+Разработчик `context-mode` [подтвердил исправление в `main`](https://github.com/mksglu/context-mode/issues/1662#issuecomment-8112294069): при чтении `skill://` модель получает инструкцию целиком. Задача открыта до релиза.
 
-<img src="./assets/toolchain.svg" width="560" alt="Мой стек: TypeScript, JavaScript, Python и Bun" />
+Предложил показывать [статус команды при сокращении вывода](https://github.com/mksglu/context-mode/issues/1661) и [исход фоновых задач в архиве OMP](https://github.com/can1357/oh-my-pi/issues/24591). Успешный `wait` не означает, что задача выполнена.
+
+<details>
+<summary>Другие предложения для OMP и context-mode</summary>
+
+- [Подсказывать, как вернуться к задаче после сжатия контекста](https://github.com/mksglu/context-mode/issues/1621).
+- [Различать пустую выдачу поиска и чтение по порядку](https://github.com/mksglu/context-mode/issues/1573).
+- [Подсказать агенту, что он повторяет одну и ту же ошибку в аргументах](https://github.com/can1357/oh-my-pi/issues/24592).
+
+</details>
 
 ## Проекты в цифрах
 
-**[XLSX Editor: 104 установки](https://www.onorca.dev/plugins/narimanisakhanov-creator/orca-xlsx-editor)** по данным каталога Orca на 21 декабря 2026 года.
+[XLSX Editor: **126 установок**](https://orca.dev/plugins/narimanisakhanov-creator/orca-xlsx-editor) по данным каталога Orca на 27 декабря 2026 года.
 
 <!-- activity:start -->
 
@@ -77,4 +103,6 @@ _Данные на 2026-12-27 11:56 UTC_
 
 ## Обратная связь
 
-[Задать вопрос или предложить идею](https://github.com/narimanisakhanov-creator/narimanisakhanov-creator/issues/new) можно на русском или английском. Это публичное обсуждение — не прикладывай рабочие файлы и ключи доступа.
+[Что мешает тебе в OMP или Orca?](https://github.com/narimanisakhanov-creator/narimanisakhanov-creator/issues/new) Напиши по-русски или по-английски. Достаточно примера и ожидаемого результата. Обсуждение публичное: не прикладывай рабочие файлы и ключи доступа.
+
+<sub>Пишу на TypeScript, JavaScript и Python. Использую Bun. [Как обновляется статистика](https://github.com/narimanisakhanov-creator/narimanisakhanov-creator/blob/main/.github/activity.py)</sub>
