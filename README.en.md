@@ -55,21 +55,21 @@ I’m testing how agents [pick up a task after context compaction](https://githu
 
 <!-- activity:start -->
 
-Projects: **4** · GitHub stars: **25** · Stable releases: **113**
+Projects: **4** · GitHub stars: **25** · Stable releases: **115**
 
 | Project | Version | Stars | Released |
 | --- | --- | ---: | --- |
 | [Settings RU](https://github.com/narimanisakhanov-creator/omp-settings-ru) | [v0.74.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.74.0) | 13 | 2026-12-24 |
-| [Statusline Studio](https://github.com/narimanisakhanov-creator/omp-statusline-studio) | [v2.2.29](https://github.com/narimanisakhanov-creator/omp-statusline-studio/releases/tag/v2.2.29) | 8 | 2026-12-17 |
+| [Statusline Studio](https://github.com/narimanisakhanov-creator/omp-statusline-studio) | [v3.0.0](https://github.com/narimanisakhanov-creator/omp-statusline-studio/releases/tag/v3.0.0) | 8 | 2026-12-26 |
 | [XLSX Editor](https://github.com/narimanisakhanov-creator/orca-xlsx-editor) | [v1.1.6](https://github.com/narimanisakhanov-creator/orca-xlsx-editor/releases/tag/v1.1.6) | 3 | 2026-12-17 |
 | [Nav Lens](https://github.com/narimanisakhanov-creator/omp-nav-lens) | [v0.5.1](https://github.com/narimanisakhanov-creator/omp-nav-lens/releases/tag/v0.5.1) | 1 | 2026-12-22 |
 
 <details>
 <summary>Previous releases and snapshot time</summary>
 
-Settings RU [v0.73.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.73.0) (2026-12-24) · Settings RU [v0.72.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.72.0) (2026-12-24)
+Statusline Studio [v2.3.0](https://github.com/narimanisakhanov-creator/omp-statusline-studio/releases/tag/v2.3.0) (2026-12-26) · Settings RU [v0.73.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.73.0) (2026-12-24)
 
-_Snapshot as of 2026-12-26 11:49 UTC_
+_Snapshot as of 2026-12-27 11:56 UTC_
 
 </details>
 
