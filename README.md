@@ -49,7 +49,7 @@
 
 <p><a href="https://narimanisakhanov-creator.github.io/flight/#workbook"><img src="./assets/key-sheet.png" width="104" align="left" alt="Открыть учебную таблицу" /></a><strong><a href="https://github.com/narimanisakhanov-creator/orca-xlsx-editor">XLSX Editor</a></strong><br />
 Найди ячейку на другом листе, поправь значение и скопируй выделение как таблицу Markdown. Всё внутри Orca, без запуска Excel.<br />
-<!-- xlsx:start --><a href="https://github.com/narimanisakhanov-creator/orca-xlsx-editor/releases/tag/v1.1.6">v1.1.6</a> · Если впервые открываешь книгу в Orca, теперь можно увидеть поиск и вставку строки до установки.<br /><!-- xlsx:end -->
+<!-- xlsx:start --><a href="https://github.com/narimanisakhanov-creator/orca-xlsx-editor/releases/tag/v1.2.0">v1.2.0</a> · Вставка и очистка диапазона отменяются за один шаг даже после сохранения.<br /><!-- xlsx:end -->
 <a href="https://narimanisakhanov-creator.github.io/flight/#workbook">Попробовать на примере</a> · <a href="https://orca.dev/plugins/narimanisakhanov-creator/orca-xlsx-editor">Открыть в Orca Plugins</a><br clear="left" /></p>
 
 <!-- more:start -->
@@ -95,13 +95,13 @@
 
 <!-- activity:start -->
 
-Проектов: **4** · Звёзд на GitHub: **25** · Стабильных релизов: **115**
+Проектов: **4** · Звёзд на GitHub: **25** · Стабильных релизов: **116**
 
 | Проект | Версия | Звёзды | Релиз |
 | --- | --- | ---: | --- |
 | [Settings RU](https://github.com/narimanisakhanov-creator/omp-settings-ru) | [v0.74.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.74.0) | 13 | 2026-12-24 |
 | [Statusline Studio](https://github.com/narimanisakhanov-creator/omp-statusline-studio) | [v3.0.0](https://github.com/narimanisakhanov-creator/omp-statusline-studio/releases/tag/v3.0.0) | 8 | 2026-12-26 |
-| [XLSX Editor](https://github.com/narimanisakhanov-creator/orca-xlsx-editor) | [v1.1.6](https://github.com/narimanisakhanov-creator/orca-xlsx-editor/releases/tag/v1.1.6) | 3 | 2026-12-17 |
+| [XLSX Editor](https://github.com/narimanisakhanov-creator/orca-xlsx-editor) | [v1.2.0](https://github.com/narimanisakhanov-creator/orca-xlsx-editor/releases/tag/v1.2.0) | 3 | 2026-12-28 |
 | [Nav Lens](https://github.com/narimanisakhanov-creator/omp-nav-lens) | [v0.5.1](https://github.com/narimanisakhanov-creator/omp-nav-lens/releases/tag/v0.5.1) | 1 | 2026-12-22 |
 
 <details>
@@ -109,7 +109,7 @@
 
 Statusline Studio [v2.3.0](https://github.com/narimanisakhanov-creator/omp-statusline-studio/releases/tag/v2.3.0) (2026-12-26) · Settings RU [v0.73.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.73.0) (2026-12-24)
 
-_Данные на 2026-12-27 11:56 UTC_
+_Данные на 2026-12-28 18:12 UTC_
 
 </details>
 
