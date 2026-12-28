@@ -89,7 +89,7 @@ I proposed keeping [command status visible in shortened output](https://github.c
 
 <!-- installs:start -->
 
-[XLSX Editor: **126 installs**](https://orca.dev/plugins/narimanisakhanov-creator/orca-xlsx-editor) in the Orca directory as of 2026-12-27.
+[XLSX Editor: **127 installs**](https://orca.dev/plugins/narimanisakhanov-creator/orca-xlsx-editor) in the Orca directory as of 2026-12-28.
 
 <!-- installs:end -->
 
