@@ -89,7 +89,7 @@
 
 <!-- installs:start -->
 
-[XLSX Editor: **127 установок**](https://orca.dev/plugins/narimanisakhanov-creator/orca-xlsx-editor) по данным каталога Orca на 2026-12-28.
+[XLSX Editor: **129 установок**](https://orca.dev/plugins/narimanisakhanov-creator/orca-xlsx-editor) по данным каталога Orca на 2026-12-28.
 
 <!-- installs:end -->
 
