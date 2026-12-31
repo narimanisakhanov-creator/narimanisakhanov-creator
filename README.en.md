@@ -72,9 +72,9 @@ Find a cell on another sheet, edit it and copy the selection as a Markdown table
 
 ### My reports and proposals
 
-The `context-mode` maintainer [confirmed a fix on `main`](https://github.com/mksglu/context-mode/issues/1662#issuecomment-8112294069) so that `skill://` reads deliver the whole guide to the model. <!-- issue-1662:start -->Issue open<!-- issue-1662:end -->.
+The `context-mode` maintainer [confirmed a fix on `main`](https://github.com/mksglu/context-mode/issues/1662#issuecomment-8112294069) so that `skill://` reads deliver the whole guide to the model. <!-- issue-1662:start -->Issue closed<!-- issue-1662:end -->.
 
-I proposed keeping [command status visible in shortened output](https://github.com/mksglu/context-mode/issues/1661) (<!-- issue-1661:start -->open<!-- issue-1661:end -->) and [background job outcomes in the OMP archive](https://github.com/can1357/oh-my-pi/issues/24591) (<!-- issue-24591:start -->open<!-- issue-24591:end -->). A successful `wait` doesn’t mean the job succeeded.
+I proposed keeping [command status visible in shortened output](https://github.com/mksglu/context-mode/issues/1661) (<!-- issue-1661:start -->closed<!-- issue-1661:end -->) and [background job outcomes in the OMP archive](https://github.com/can1357/oh-my-pi/issues/24591) (<!-- issue-24591:start -->open<!-- issue-24591:end -->). A successful `wait` doesn’t mean the job succeeded.
 
 <details>
 <summary>Other proposals for OMP and context-mode</summary>

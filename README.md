@@ -72,9 +72,9 @@
 
 ### Мои отчёты и предложения
 
-Разработчик `context-mode` [подтвердил исправление в `main`](https://github.com/mksglu/context-mode/issues/1662#issuecomment-8112294069): при чтении `skill://` модель получает инструкцию целиком. <!-- issue-1662:start -->Задача открыта<!-- issue-1662:end -->.
+Разработчик `context-mode` [подтвердил исправление в `main`](https://github.com/mksglu/context-mode/issues/1662#issuecomment-8112294069): при чтении `skill://` модель получает инструкцию целиком. <!-- issue-1662:start -->Задача закрыта<!-- issue-1662:end -->.
 
-Предложил показывать [статус команды при сокращении вывода](https://github.com/mksglu/context-mode/issues/1661) (<!-- issue-1661:start -->открыто<!-- issue-1661:end -->) и [исход фоновых задач в архиве OMP](https://github.com/can1357/oh-my-pi/issues/24591) (<!-- issue-24591:start -->открыто<!-- issue-24591:end -->). Успешный `wait` не означает, что задача выполнена.
+Предложил показывать [статус команды при сокращении вывода](https://github.com/mksglu/context-mode/issues/1661) (<!-- issue-1661:start -->закрыто<!-- issue-1661:end -->) и [исход фоновых задач в архиве OMP](https://github.com/can1357/oh-my-pi/issues/24591) (<!-- issue-24591:start -->открыто<!-- issue-24591:end -->). Успешный `wait` не означает, что задача выполнена.
 
 <details>
 <summary>Другие предложения для OMP и context-mode</summary>
