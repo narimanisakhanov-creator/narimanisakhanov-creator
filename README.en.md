@@ -39,7 +39,7 @@ Splitting your terminal? Press <kbd>W</kbd> to pick a compact status line for na
 
 <p><a href="https://narimanisakhanov-creator.github.io/omp-settings-ru/en.html#demo"><img src="./assets/key-settings.png" width="104" align="left" alt="Try the settings search" /></a><strong><a href="https://github.com/narimanisakhanov-creator/omp-settings-ru">Settings RU</a></strong><br />
 Search <code>/settings</code> in Russian and check the original text. Tab and group names stay in English.<br />
-<!-- settings:start --><a href="https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.76.0">v0.76.0</a> · OMP 19.8.15 &#8594; 19.8.16. New settings translated&#58; 1. 550 of 550 entries translated.<br /><!-- settings:end -->
+<!-- settings:start --><a href="https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.79.0">v0.79.0</a> · OMP 19.9.1 &#8594; 19.9.2. No new translations were needed for this version. 552 of 552 entries translated.<br /><!-- settings:end -->
 <a href="https://narimanisakhanov-creator.github.io/omp-settings-ru/en.html#demo">Try search</a><br clear="left" /></p>
 
 <p><a href="https://narimanisakhanov-creator.github.io/en.html#nav-lens"><img src="./assets/key-search.png" width="104" align="left" alt="Replay a repeated search" /></a><strong><a href="https://github.com/narimanisakhanov-creator/omp-nav-lens">Nav Lens</a></strong><br />
@@ -95,11 +95,11 @@ I proposed keeping [command status visible in shortened output](https://github.c
 
 <!-- activity:start -->
 
-Projects: **4** · GitHub stars: **25** · Stable releases: **118**
+Projects: **4** · GitHub stars: **25** · Stable releases: **121**
 
 | Project | Version | Stars | Released |
 | --- | --- | ---: | --- |
-| [Settings RU](https://github.com/narimanisakhanov-creator/omp-settings-ru) | [v0.76.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.76.0) | 13 | 2026-12-31 |
+| [Settings RU](https://github.com/narimanisakhanov-creator/omp-settings-ru) | [v0.79.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.79.0) | 13 | 2027-01-02 |
 | [Statusline Studio](https://github.com/narimanisakhanov-creator/omp-statusline-studio) | [v3.0.0](https://github.com/narimanisakhanov-creator/omp-statusline-studio/releases/tag/v3.0.0) | 8 | 2026-12-26 |
 | [XLSX Editor](https://github.com/narimanisakhanov-creator/orca-xlsx-editor) | [v1.2.0](https://github.com/narimanisakhanov-creator/orca-xlsx-editor/releases/tag/v1.2.0) | 3 | 2026-12-28 |
 | [Nav Lens](https://github.com/narimanisakhanov-creator/omp-nav-lens) | [v0.5.1](https://github.com/narimanisakhanov-creator/omp-nav-lens/releases/tag/v0.5.1) | 1 | 2026-12-22 |
@@ -107,9 +107,9 @@ Projects: **4** · GitHub stars: **25** · Stable releases: **118**
 <details>
 <summary>Previous releases and snapshot time</summary>
 
-Settings RU [v0.75.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.75.0) (2026-12-29) · Statusline Studio [v2.3.0](https://github.com/narimanisakhanov-creator/omp-statusline-studio/releases/tag/v2.3.0) (2026-12-26)
+Settings RU [v0.78.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.78.0) (2027-01-02) · Settings RU [v0.77.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.77.0) (2027-01-02)
 
-_Snapshot as of 2026-12-31 06:23 UTC_
+_Snapshot as of 2027-01-02 17:25 UTC_
 
 </details>
 

@@ -39,7 +39,7 @@
 
 <p><a href="https://narimanisakhanov-creator.github.io/omp-settings-ru/#demo"><img src="./assets/key-settings.png" width="104" align="left" alt="Попробовать поиск настроек" /></a><strong><a href="https://github.com/narimanisakhanov-creator/omp-settings-ru">Settings RU</a></strong><br />
 Ищи в <code>/settings</code> по-русски и сверяй перевод с оригиналом. Названия вкладок и групп остаются на английском.<br />
-<!-- settings:start --><a href="https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.76.0">v0.76.0</a> · OMP 19.8.15 &#8594; 19.8.16. Новые настройки на русском&#58; 1 &#8212; Напоминание о восстановлении после Snapcompact &#40;compaction.snapcompactReminder&#41;.<br /><!-- settings:end -->
+<!-- settings:start --><a href="https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.79.0">v0.79.0</a> · OMP 19.9.1 &#8594; 19.9.2. Новые переводы не потребовались&#58; каталог подходит к исходным текстам этой версии. Переведено 552 из 552 записей.<br /><!-- settings:end -->
 <a href="https://narimanisakhanov-creator.github.io/omp-settings-ru/#demo">Попробовать поиск</a><br clear="left" /></p>
 
 <p><a href="https://narimanisakhanov-creator.github.io/flight/#nav-lens"><img src="./assets/key-search.png" width="104" align="left" alt="Разобрать повторный поиск" /></a><strong><a href="https://github.com/narimanisakhanov-creator/omp-nav-lens">Nav Lens</a></strong><br />
@@ -95,11 +95,11 @@
 
 <!-- activity:start -->
 
-Проектов: **4** · Звёзд на GitHub: **25** · Стабильных релизов: **118**
+Проектов: **4** · Звёзд на GitHub: **25** · Стабильных релизов: **121**
 
 | Проект | Версия | Звёзды | Релиз |
 | --- | --- | ---: | --- |
-| [Settings RU](https://github.com/narimanisakhanov-creator/omp-settings-ru) | [v0.76.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.76.0) | 13 | 2026-12-31 |
+| [Settings RU](https://github.com/narimanisakhanov-creator/omp-settings-ru) | [v0.79.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.79.0) | 13 | 2027-01-02 |
 | [Statusline Studio](https://github.com/narimanisakhanov-creator/omp-statusline-studio) | [v3.0.0](https://github.com/narimanisakhanov-creator/omp-statusline-studio/releases/tag/v3.0.0) | 8 | 2026-12-26 |
 | [XLSX Editor](https://github.com/narimanisakhanov-creator/orca-xlsx-editor) | [v1.2.0](https://github.com/narimanisakhanov-creator/orca-xlsx-editor/releases/tag/v1.2.0) | 3 | 2026-12-28 |
 | [Nav Lens](https://github.com/narimanisakhanov-creator/omp-nav-lens) | [v0.5.1](https://github.com/narimanisakhanov-creator/omp-nav-lens/releases/tag/v0.5.1) | 1 | 2026-12-22 |
@@ -107,9 +107,9 @@
 <details>
 <summary>Предыдущие релизы и время обновления</summary>
 
-Settings RU [v0.75.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.75.0) (2026-12-29) · Statusline Studio [v2.3.0](https://github.com/narimanisakhanov-creator/omp-statusline-studio/releases/tag/v2.3.0) (2026-12-26)
+Settings RU [v0.78.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.78.0) (2027-01-02) · Settings RU [v0.77.0](https://github.com/narimanisakhanov-creator/omp-settings-ru/releases/tag/v0.77.0) (2027-01-02)
 
-_Данные на 2026-12-31 06:23 UTC_
+_Данные на 2027-01-02 17:25 UTC_
 
 </details>
 
